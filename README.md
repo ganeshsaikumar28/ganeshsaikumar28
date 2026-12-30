@@ -17,15 +17,6 @@ I enjoy learning new technologies, developing practical projects, and solving re
 - 🌱 Continuously improving my technical skills
 - 🎯 Aspiring AI/ML Engineer
 
-## 🛠️ Technologies & Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-</p>
 
 ## 🌟 Featured Project
 
@@ -41,7 +32,7 @@ An AI-powered student productivity and learning platform designed to make studyi
 - 🎯 Goal Tracking
 - 📊 Progress Dashboard
 
-🔗 **[Visit Live Website](https://study-beneficial-smart-sync.base44.app)**
+🔗 **[Visit Live Website]([https://study-beneficial-smart-sync.base44.app](https://study-beneficial-smart-sync.base44.app))**
 
 📂 **[View GitHub Repository](https://github.com/ganeshsaikumar28/Learnova)**
 
@@ -56,7 +47,7 @@ An AI-powered student productivity and learning platform designed to make studyi
 ## 📫 Connect With Me
 
 - GitHub: [ganeshsaikumar28](https://github.com/ganeshsaikumar28)
-- LinkedIn: [Add your LinkedIn URL here]
+- LinkedIn: (https://www.linkedin.com/in/ganesh-sai-kumar-nizampurkar-895aa5423/)]
 
 ---
 
